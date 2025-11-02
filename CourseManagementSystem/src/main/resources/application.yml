@@ -1,0 +1,5 @@
+spring:
+  profiles:
+    active: dev  # 默认使用开发环境
+  application:
+    name: CourseManagementSystem
